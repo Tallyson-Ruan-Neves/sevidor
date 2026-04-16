@@ -1,2 +1,2 @@
-# se
+# sevidor
 Mine server (casual)
